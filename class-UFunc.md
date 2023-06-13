@@ -1,1 +1,1 @@
-# class `UFunc`
+## `Methods`
