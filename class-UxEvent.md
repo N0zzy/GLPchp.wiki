@@ -1,6 +1,6 @@
-# class `UxEvent`
+## `Methods`
 
-## method `On`
+### `On`
 
 public function `On` (string  *`$event`*, PhpValue *`$obj`*, PhpCallable *`$action`*, array *`$args`* = null) : ***void***
 
@@ -13,7 +13,7 @@ public function `On` (string  *`$event`*, PhpValue *`$obj`*, PhpCallable *`$acti
 
 > **return**: *void*
 
-## method `OnListener`
+### `OnListener`
 
 > adding a function or method (callable)
 
@@ -28,7 +28,7 @@ public Callable `OnListener`(string *`$event`*, PhpValue *`$current`*, PhpArray 
 
 > **return**:  *void*
 
-## method `OnListenerAll` (all modifier)
+### `OnListenerAll` (all modifier)
 
 > adding a function or method (callable)
 
@@ -42,21 +42,5 @@ public Callable `OnListenerAll`(string *`$event`*, PhpValue *`$current`*, PhpArr
 | array       | args     | null    | arguments for function     |
 
 > **return**:  *void*
-
-
-# class `UFunc`
-
-## method `Add`
-
-> adding a function (callable)
-
-public static `Add`(PhpCallable *`$action`*, array *`$args`* = null): ***\Godot\Callable***
-
-| Type        | Arg Name | Default | Description            |
-|:------------|:---------|:--------|:-----------------------|
-| PhpCallable | $action  |         | callable function      |
-| array       | $args    | null    | arguments for function |
-
-> **return**:  *Godot\Callable*
 
 
