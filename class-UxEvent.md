@@ -28,7 +28,7 @@ public Callable `OnListener`(string *`$event`*, PhpValue *`$current`*, PhpArray 
 
 > **return**:  *void*
 
-### `OnListenerAll` (all modifier)
+### `OnListenerAll` (all modifiers)
 
 > adding a function or method (callable)
 
